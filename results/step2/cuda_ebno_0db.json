@@ -1,0 +1,19 @@
+{
+  "device": "cuda:0",
+  "ebno_db": 0.0,
+  "batch_size": 256,
+  "k": 512,
+  "n": 1024,
+  "num_bits_per_symbol": 2,
+  "code_rate": 0.5,
+  "bit_errors": 21244,
+  "total_bits": 131072,
+  "ber": 0.162078857421875,
+  "block_errors": 254,
+  "total_blocks": 256,
+  "bler": 0.9921875,
+  "torch_version": "2.14.1+cu130",
+  "sionna_version": "2.2.0",
+  "python_version": "3.12.2",
+  "gpu_name": "NVIDIA RTX A5000"
+}

@@ -1,0 +1,18 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local datasets and large outputs
+data/
+checkpoints/
+results/raw/
+
+# Editor files
+.vscode/
+.idea/
