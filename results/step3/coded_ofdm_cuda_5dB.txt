@@ -1,0 +1,61 @@
+python : W1213 17:23:19.206000 32268 Lib\site-packages\torch\utils\flop_counter.py:113] 
+triton not found; flop counting will not work for triton kernels
+At line:1 char:1
++ python scripts/check_coded_ofdm.py --device cuda --mode tdl --ebno 5  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1213 17:23:19.... triton kernels:String) [], R 
+   emoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Device: cuda:0
+Batch size: 256
+Channel mode: tdl
+Reference Eb/N0 (dB): 5.0
+
+Resource grid
+Data symbols: 624
+Information bits: 624
+Coded bits: 1248
+
+Transmitter
+Information bits shape: torch.Size([256, 1, 1, 624])
+Coded bits shape: torch.Size([256, 1, 1, 1248])
+QPSK symbols shape: torch.Size([256, 1, 1, 624])
+OFDM grid shape: torch.Size([256, 1, 1, 14, 64])
+TRANSMITTER VERIFIED
+Full channel shape: torch.Size([256, 1, 1, 1, 1, 14, 64])
+
+Wireless channel
+Reference noise variance: 0.46116548776626587
+Received grid shape: torch.Size([256, 1, 1, 14, 64])
+SISO channel shape: torch.Size([256, 1, 1, 14, 64])
+CHANNEL APPLICATION VERIFIED
+
+Data extraction
+Data mask shape: torch.Size([14, 64])
+Number of data elements: 624
+Transmitted data shape: torch.Size([256, 624])
+Received data shape: torch.Size([256, 624])
+Data channel shape: torch.Size([256, 624])
+DATA EXTRACTION VERIFIED
+
+Equalization
+Equalized symbols shape: torch.Size([256, 624])
+Effective noise shape: torch.Size([256, 624])
+Symbol MSE: 4.841257572174072
+EQUALIZATION VERIFIED
+
+Receiver
+LLR shape: torch.Size([256, 1, 1, 1248])
+Decoded bits shape: torch.Size([256, 1, 1, 624])
+RECEIVER VERIFIED
+
+Communication performance
+Total information bits: 159744
+Bit errors: 15560
+Total blocks: 256
+Block errors: 106
+BER: 0.09740585
+BLER: 0.41406250
+
+CODED OFDM LINK VERIFIED

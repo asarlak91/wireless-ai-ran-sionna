@@ -1,0 +1,52 @@
+Device: cpu
+Batch size: 64
+Channel mode: tdl
+Reference Eb/N0 (dB): 5.0
+
+Resource grid
+Data symbols: 624
+Information bits: 624
+Coded bits: 1248
+
+Transmitter
+Information bits shape: torch.Size([64, 1, 1, 624])
+Coded bits shape: torch.Size([64, 1, 1, 1248])
+QPSK symbols shape: torch.Size([64, 1, 1, 624])
+OFDM grid shape: torch.Size([64, 1, 1, 14, 64])
+TRANSMITTER VERIFIED
+Full channel shape: torch.Size([64, 1, 1, 1, 1, 14, 64])
+
+Wireless channel
+Reference noise variance: 0.46116548776626587
+Received grid shape: torch.Size([64, 1, 1, 14, 64])
+SISO channel shape: torch.Size([64, 1, 1, 14, 64])
+CHANNEL APPLICATION VERIFIED
+
+Data extraction
+Data mask shape: torch.Size([14, 64])
+Number of data elements: 624
+Transmitted data shape: torch.Size([64, 624])
+Received data shape: torch.Size([64, 624])
+Data channel shape: torch.Size([64, 624])
+DATA EXTRACTION VERIFIED
+
+Equalization
+Equalized symbols shape: torch.Size([64, 624])
+Effective noise shape: torch.Size([64, 624])
+Symbol MSE: 3.665147066116333
+EQUALIZATION VERIFIED
+
+Receiver
+LLR shape: torch.Size([64, 1, 1, 1248])
+Decoded bits shape: torch.Size([64, 1, 1, 624])
+RECEIVER VERIFIED
+
+Communication performance
+Total information bits: 39936
+Bit errors: 3525
+Total blocks: 64
+Block errors: 30
+BER: 0.08826623
+BLER: 0.46875000
+
+CODED OFDM LINK VERIFIED
