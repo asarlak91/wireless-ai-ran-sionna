@@ -1,0 +1,28 @@
+{
+    "device": "cuda:0",
+    "mode": "tdl",
+    "ebno_db": 3.0,
+    "batch_size": 256,
+    "seed": 42,
+    "channel_mse": 0.35966137051582336,
+    "theoretical_channel_mse": 0.3654490113258362,
+    "noise_variance": 0.7308980226516724,
+    "perfect_csi": {
+        "symbol_mse": 7.672874927520752,
+        "ber": 0.15306991185897437,
+        "bler": 0.6015625,
+        "bit_errors": 24452,
+        "block_errors": 154,
+        "total_bits": 159744,
+        "total_blocks": 256
+    },
+    "estimated_csi": {
+        "symbol_mse": 11.677817344665527,
+        "ber": 0.22593023838141027,
+        "bler": 0.78125,
+        "bit_errors": 36091,
+        "block_errors": 200,
+        "total_bits": 159744,
+        "total_blocks": 256
+    }
+}

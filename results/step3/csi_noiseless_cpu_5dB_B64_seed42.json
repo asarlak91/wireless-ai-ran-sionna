@@ -1,0 +1,28 @@
+{
+    "device": "cpu",
+    "mode": "noiseless",
+    "ebno_db": 5.0,
+    "batch_size": 64,
+    "seed": 42,
+    "channel_mse": 3.676890402933876e-15,
+    "theoretical_channel_mse": 0.0,
+    "noise_variance": 0.0,
+    "perfect_csi": {
+        "symbol_mse": 6.74567255962784e-15,
+        "ber": 0.0,
+        "bler": 0.0,
+        "bit_errors": 0,
+        "block_errors": 0,
+        "total_bits": 39936,
+        "total_blocks": 64
+    },
+    "estimated_csi": {
+        "symbol_mse": 7.479060366898452e-15,
+        "ber": 0.0,
+        "bler": 0.0,
+        "bit_errors": 0,
+        "block_errors": 0,
+        "total_bits": 39936,
+        "total_blocks": 64
+    }
+}
