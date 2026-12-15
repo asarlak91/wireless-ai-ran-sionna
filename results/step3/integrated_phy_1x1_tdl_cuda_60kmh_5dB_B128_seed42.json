@@ -1,0 +1,54 @@
+{
+    "device": "cuda:0",
+    "antennas": 1,
+    "speed_kmh": 60.0,
+    "reference_ebno_db": 5.0,
+    "mode": "tdl",
+    "batch_size": 128,
+    "information_bits_per_stream": 624,
+    "information_bits_per_grid": 624,
+    "coded_bits_per_stream": 1248,
+    "noise_variance": 0.46116548776626587,
+    "tx_power": 0.8125000596046448,
+    "channel_mse": 0.41120409965515137,
+    "perfect": {
+        "ber": 0.12329727564102565,
+        "bler": 0.515625,
+        "bit_errors": 9848,
+        "block_errors": 66,
+        "total_bits": 79872,
+        "total_blocks": 128,
+        "symbol_mse": 5.920568466186523,
+        "mean_sinr_db": 3.2169411182403564,
+        "delivered_bits_per_grid": 302.25
+    },
+    "estimated": {
+        "ber": 0.23461288060897437,
+        "bler": 0.7890625,
+        "bit_errors": 18739,
+        "block_errors": 101,
+        "total_bits": 79872,
+        "total_blocks": 128,
+        "symbol_mse": 6.187290191650391,
+        "mean_sinr_db": 1.6769856214523315,
+        "delivered_bits_per_grid": 131.625
+    },
+    "configuration": {
+        "antennas": 1,
+        "speed_kmh": 60.0,
+        "device": "cuda:0",
+        "seed": 42,
+        "fft_size": 64,
+        "num_symbols": 14,
+        "subcarrier_spacing": 30000.0,
+        "carrier_frequency": 3500000000.0,
+        "delay_spread": 3e-07,
+        "cp_length": 16,
+        "bits_per_symbol": 2,
+        "code_rate": 0.5
+    },
+    "versions": {
+        "torch": "2.14.1+cu126",
+        "sionna": "2.2.0"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "device": "cpu",
+    "antennas": 1,
+    "speed_kmh": 0,
+    "reference_ebno_db": 5,
+    "mode": "sanity",
+    "batch_size": 32,
+    "information_bits_per_stream": 624,
+    "information_bits_per_grid": 624,
+    "coded_bits_per_stream": 1248,
+    "noise_variance": 0.0,
+    "tx_power": 0.8125,
+    "channel_mse": 3.552713678800501e-15,
+    "perfect": {
+        "ber": 0.0,
+        "bler": 0.0,
+        "bit_errors": 0,
+        "block_errors": 0,
+        "total_bits": 19968,
+        "total_blocks": 32,
+        "symbol_mse": 0.0,
+        "mean_sinr_db": 39.9992790222168,
+        "delivered_bits_per_grid": 624.0
+    },
+    "estimated": {
+        "ber": 0.0,
+        "bler": 0.0,
+        "bit_errors": 0,
+        "block_errors": 0,
+        "total_bits": 19968,
+        "total_blocks": 32,
+        "symbol_mse": 2.8421706042272218e-14,
+        "mean_sinr_db": 39.9992790222168,
+        "delivered_bits_per_grid": 624.0
+    },
+    "configuration": {
+        "antennas": 1,
+        "speed_kmh": 0,
+        "device": "cpu",
+        "seed": 42,
+        "fft_size": 64,
+        "num_symbols": 14,
+        "subcarrier_spacing": 30000.0,
+        "carrier_frequency": 3500000000.0,
+        "delay_spread": 3e-07,
+        "cp_length": 16,
+        "bits_per_symbol": 2,
+        "code_rate": 0.5
+    },
+    "versions": {
+        "torch": "2.14.1+cu126",
+        "sionna": "2.2.0"
+    }
+}
