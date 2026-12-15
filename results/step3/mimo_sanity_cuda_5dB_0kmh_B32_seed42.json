@@ -1,0 +1,70 @@
+{
+    "device": "cuda:0",
+    "mode": "sanity",
+    "reference_ebno_db": 5.0,
+    "speed_kmh": 0.0,
+    "batch_size": 32,
+    "seed": 42,
+    "comparison": [
+        {
+            "system": "SISO",
+            "num_antennas": 1,
+            "num_streams": 1,
+            "information_bits_per_stream": 624,
+            "information_bits_per_grid": 624,
+            "average_total_tx_power": 0.8125000596046448,
+            "noise_variance": 0.0,
+            "channel_mse": 3.552713678800501e-15,
+            "perfect_csi": {
+                "ber": 0.0,
+                "bler": 0.0,
+                "symbol_mse": 7.105426934084528e-15,
+                "bit_errors": 0,
+                "block_errors": 0,
+                "total_bits": 19968,
+                "total_blocks": 32,
+                "delivered_bits_per_grid": 624.0
+            },
+            "estimated_csi": {
+                "ber": 0.0,
+                "bler": 0.0,
+                "symbol_mse": 2.8421707736338113e-14,
+                "bit_errors": 0,
+                "block_errors": 0,
+                "total_bits": 19968,
+                "total_blocks": 32,
+                "delivered_bits_per_grid": 624.0
+            }
+        },
+        {
+            "system": "MIMO",
+            "num_antennas": 2,
+            "num_streams": 2,
+            "information_bits_per_stream": 624,
+            "information_bits_per_grid": 1248,
+            "average_total_tx_power": 0.8124999403953552,
+            "noise_variance": 0.0,
+            "channel_mse": 0.0,
+            "perfect_csi": {
+                "ber": 0.0,
+                "bler": 0.0,
+                "symbol_mse": 2.9867816664364e-08,
+                "bit_errors": 0,
+                "block_errors": 0,
+                "total_bits": 39936,
+                "total_blocks": 64,
+                "delivered_bits_per_grid": 1248.0
+            },
+            "estimated_csi": {
+                "ber": 0.0,
+                "bler": 0.0,
+                "symbol_mse": 2.9867816664364e-08,
+                "bit_errors": 0,
+                "block_errors": 0,
+                "total_bits": 39936,
+                "total_blocks": 64,
+                "delivered_bits_per_grid": 1248.0
+            }
+        }
+    ]
+}

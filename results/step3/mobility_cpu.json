@@ -1,0 +1,26 @@
+[
+    {
+        "speed_kmh": 0,
+        "doppler_hz": 0.0,
+        "final_correlation": 0.9999998807907104,
+        "final_aging_mse": 0.0
+    },
+    {
+        "speed_kmh": 30,
+        "doppler_hz": 97.22222222222223,
+        "final_correlation": 0.1631285697221756,
+        "final_aging_mse": 1.6141871213912964
+    },
+    {
+        "speed_kmh": 60,
+        "doppler_hz": 194.44444444444446,
+        "final_correlation": 0.08085661381483078,
+        "final_aging_mse": 1.8940658569335938
+    },
+    {
+        "speed_kmh": 120,
+        "doppler_hz": 388.8888888888889,
+        "final_correlation": 0.06392261385917664,
+        "final_aging_mse": 2.121427536010742
+    }
+]

@@ -1,0 +1,70 @@
+{
+    "device": "cuda:0",
+    "mode": "tdl",
+    "reference_ebno_db": 5.0,
+    "speed_kmh": 60.0,
+    "batch_size": 128,
+    "seed": 42,
+    "comparison": [
+        {
+            "system": "SISO",
+            "num_antennas": 1,
+            "num_streams": 1,
+            "information_bits_per_stream": 624,
+            "information_bits_per_grid": 624,
+            "average_total_tx_power": 0.8125000596046448,
+            "noise_variance": 0.46116548776626587,
+            "channel_mse": 0.41120409965515137,
+            "perfect_csi": {
+                "ber": 0.12274639423076923,
+                "bler": 0.5,
+                "symbol_mse": 5.920568466186523,
+                "bit_errors": 9804,
+                "block_errors": 64,
+                "total_bits": 79872,
+                "total_blocks": 128,
+                "delivered_bits_per_grid": 312.0
+            },
+            "estimated_csi": {
+                "ber": 0.2369666466346154,
+                "bler": 0.796875,
+                "symbol_mse": 6.251391410827637,
+                "bit_errors": 18927,
+                "block_errors": 102,
+                "total_bits": 79872,
+                "total_blocks": 128,
+                "delivered_bits_per_grid": 126.75
+            }
+        },
+        {
+            "system": "MIMO",
+            "num_antennas": 2,
+            "num_streams": 2,
+            "information_bits_per_stream": 624,
+            "information_bits_per_grid": 1248,
+            "average_total_tx_power": 0.8124999403953552,
+            "noise_variance": 0.46116548776626587,
+            "channel_mse": 0.1625141203403473,
+            "perfect_csi": {
+                "ber": 0.11783228165064102,
+                "bler": 0.53515625,
+                "symbol_mse": 1.4136803150177002,
+                "bit_errors": 18823,
+                "block_errors": 137,
+                "total_bits": 159744,
+                "total_blocks": 256,
+                "delivered_bits_per_grid": 580.125
+            },
+            "estimated_csi": {
+                "ber": 0.2063113481570513,
+                "bler": 0.79296875,
+                "symbol_mse": 1.496241807937622,
+                "bit_errors": 32957,
+                "block_errors": 203,
+                "total_bits": 159744,
+                "total_blocks": 256,
+                "delivered_bits_per_grid": 258.375
+            }
+        }
+    ]
+}

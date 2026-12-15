@@ -1,0 +1,31 @@
+{
+    "device": "cuda:0",
+    "speed_kmh": 120.0,
+    "doppler_hz": 388.8888888888889,
+    "mode": "tdl",
+    "ebno_db": 5.0,
+    "batch_size": 256,
+    "seed": 42,
+    "noise_variance": 0.46116548776626587,
+    "channel_mse": 0.31303414702415466,
+    "noise_only_mse": 0.23058274388313293,
+    "channel_variation_mse": 0.30156466364860535,
+    "perfect_csi": {
+        "symbol_mse": 4.662787437438965,
+        "ber": 0.09882061298076923,
+        "bler": 0.43359375,
+        "bit_errors": 15786,
+        "block_errors": 111,
+        "total_bits": 159744,
+        "total_blocks": 256
+    },
+    "estimated_csi": {
+        "symbol_mse": 5.699931621551514,
+        "ber": 0.19807316706730768,
+        "bler": 0.6953125,
+        "bit_errors": 31641,
+        "block_errors": 178,
+        "total_bits": 159744,
+        "total_blocks": 256
+    }
+}
