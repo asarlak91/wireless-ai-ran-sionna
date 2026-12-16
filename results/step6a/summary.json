@@ -1,0 +1,8 @@
+{
+  "generated": 343,
+  "delivered": 131,
+  "expired": 79,
+  "retry_dropped": 37,
+  "pending": 96,
+  "delivered_bytes": 16000
+}

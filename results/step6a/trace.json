@@ -1,0 +1,4034 @@
+[
+  {
+    "time_ms": 1,
+    "events": [
+      {
+        "vehicle": 1,
+        "group": 0,
+        "packet": 0,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 1,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 2,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "time_ms": 2,
+    "events": [
+      {
+        "vehicle": 1,
+        "group": 0,
+        "packet": 5,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 6,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 2,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "time_ms": 3,
+    "events": [
+      {
+        "vehicle": 5,
+        "group": 0,
+        "packet": 2,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 6,
+        "group": 1,
+        "packet": 3,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 8,
+        "group": 2,
+        "packet": 4,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "time_ms": 4,
+    "events": [
+      {
+        "vehicle": 5,
+        "group": 0,
+        "packet": 7,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 6,
+        "group": 1,
+        "packet": 8,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 8,
+        "group": 2,
+        "packet": 9,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "time_ms": 5,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 12,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 13,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 14,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "time_ms": 6,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 12,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 17,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 13,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "time_ms": 7,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 12,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 17,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 21,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "time_ms": 8,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 16,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 23,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 24,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      1,
+      1,
+      2
+    ]
+  },
+  {
+    "time_ms": 9,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 16,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 27,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 28,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      1,
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "time_ms": 10,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 16,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 27,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 32,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      1,
+      4,
+      3,
+      2,
+      2,
+      4
+    ]
+  },
+  {
+    "time_ms": 11,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 20,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 28,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 7,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      4,
+      3,
+      3,
+      3,
+      4
+    ]
+  },
+  {
+    "time_ms": 12,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 20,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 39,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 40,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      5,
+      3,
+      3,
+      3,
+      4
+    ]
+  },
+  {
+    "time_ms": 13,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 20,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 39,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 7,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      4,
+      3,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "time_ms": 14,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 31,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 42,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 47,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      5,
+      3,
+      3,
+      4,
+      6
+    ]
+  },
+  {
+    "time_ms": 15,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 31,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 46,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 52,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      2,
+      0,
+      0,
+      0,
+      5,
+      3,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "time_ms": 16,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 31,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 46,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 54,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      1,
+      0,
+      1,
+      0,
+      5,
+      4,
+      3,
+      6,
+      6
+    ]
+  },
+  {
+    "time_ms": 17,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 38,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 51,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 54,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      1,
+      5,
+      4,
+      4,
+      6,
+      7
+    ]
+  },
+  {
+    "time_ms": 18,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 38,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 57,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 18,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      2,
+      5,
+      5,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "time_ms": 19,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 38,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 65,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 66,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      3,
+      6,
+      5,
+      6,
+      6,
+      8
+    ]
+  },
+  {
+    "time_ms": 20,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 45,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 71,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 57,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      3,
+      6,
+      6,
+      6,
+      6,
+      9
+    ]
+  },
+  {
+    "time_ms": 21,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 45,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 61,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 18,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      8
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      4,
+      7,
+      6,
+      7,
+      6,
+      9
+    ]
+  },
+  {
+    "time_ms": 22,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 45,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 79,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 80,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      1,
+      4,
+      7,
+      6,
+      7,
+      7,
+      10
+    ]
+  },
+  {
+    "time_ms": 23,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 50,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 84,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 85,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      11
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      1,
+      2,
+      4,
+      7,
+      5,
+      7,
+      8,
+      10
+    ]
+  },
+  {
+    "time_ms": 24,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 50,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 89,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 85,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      5,
+      1,
+      1,
+      2,
+      4,
+      7,
+      5,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "time_ms": 25,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 50,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 89,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 90,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      3,
+      4,
+      7,
+      6,
+      9,
+      9,
+      11
+    ]
+  },
+  {
+    "time_ms": 26,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 60,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 80,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 61,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      2,
+      3,
+      8,
+      7,
+      9,
+      9,
+      12
+    ]
+  },
+  {
+    "time_ms": 27,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 60,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 86,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 67,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      25,
+      26
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      1,
+      3,
+      7,
+      8,
+      9,
+      10,
+      12
+    ]
+  },
+  {
+    "time_ms": 28,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 60,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 93,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 67,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      1,
+      2,
+      7,
+      8,
+      9,
+      10,
+      13
+    ]
+  },
+  {
+    "time_ms": 29,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 64,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 93,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 72,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      2,
+      7,
+      8,
+      9,
+      11,
+      13
+    ]
+  },
+  {
+    "time_ms": 30,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 64,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 75,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 18,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      }
+    ],
+    "expired": [
+      37
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      2,
+      6,
+      8,
+      9,
+      10,
+      13
+    ]
+  },
+  {
+    "time_ms": 31,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 64,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 107,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 108,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      1,
+      2,
+      7,
+      9,
+      10,
+      11,
+      13
+    ]
+  },
+  {
+    "time_ms": 32,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 83,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 113,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 108,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      44
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      7,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "time_ms": 33,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 83,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 115,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 75,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      48
+    ],
+    "queue_lengths": [
+      3,
+      1,
+      0,
+      0,
+      3,
+      6,
+      9,
+      10,
+      11,
+      13
+    ]
+  },
+  {
+    "time_ms": 34,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 83,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 115,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 75,
+        "attempts": 3,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      53
+    ],
+    "queue_lengths": [
+      2,
+      1,
+      0,
+      0,
+      3,
+      6,
+      9,
+      10,
+      10,
+      13
+    ]
+  },
+  {
+    "time_ms": 35,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 88,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 117,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 120,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      55
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      1,
+      4,
+      6,
+      8,
+      11,
+      11,
+      13
+    ]
+  },
+  {
+    "time_ms": 36,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 88,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 120,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 121,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      58
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      4,
+      7,
+      9,
+      10,
+      11,
+      14
+    ]
+  },
+  {
+    "time_ms": 37,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 88,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 129,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 105,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      63
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      7,
+      9,
+      9,
+      11,
+      14
+    ]
+  },
+  {
+    "time_ms": 38,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 103,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 131,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 132,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      69
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      7,
+      10,
+      9,
+      11,
+      14
+    ]
+  },
+  {
+    "time_ms": 39,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 103,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 136,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 114,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      1,
+      0,
+      0,
+      5,
+      7,
+      10,
+      9,
+      11,
+      14
+    ]
+  },
+  {
+    "time_ms": 40,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 103,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 136,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 138,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      1,
+      6,
+      7,
+      10,
+      9,
+      12,
+      15
+    ]
+  },
+  {
+    "time_ms": 41,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 119,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 142,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 138,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      6,
+      8,
+      10,
+      9,
+      13,
+      15
+    ]
+  },
+  {
+    "time_ms": 42,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 119,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 145,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 146,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      87
+    ],
+    "queue_lengths": [
+      3,
+      1,
+      0,
+      0,
+      6,
+      8,
+      11,
+      10,
+      13,
+      16
+    ]
+  },
+  {
+    "time_ms": 43,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 119,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 145,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 114,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      1,
+      0,
+      0,
+      5,
+      8,
+      12,
+      11,
+      14,
+      17
+    ]
+  },
+  {
+    "time_ms": 44,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 125,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 152,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 157,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      96
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      5,
+      8,
+      12,
+      12,
+      14,
+      16
+    ]
+  },
+  {
+    "time_ms": 45,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 125,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 157,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 160,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      97
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      5,
+      8,
+      12,
+      12,
+      14,
+      16
+    ]
+  },
+  {
+    "time_ms": 46,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 125,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 159,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 162,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      102
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      1,
+      6,
+      8,
+      12,
+      12,
+      15,
+      15
+    ]
+  },
+  {
+    "time_ms": 47,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 135,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 166,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 162,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      104
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      7,
+      8,
+      12,
+      12,
+      15,
+      14
+    ]
+  },
+  {
+    "time_ms": 48,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 135,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 118,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 33,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      7,
+      8,
+      12,
+      12,
+      15,
+      15
+    ]
+  },
+  {
+    "time_ms": 49,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 135,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 118,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 33,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      9,
+      12,
+      12,
+      16,
+      15
+    ]
+  },
+  {
+    "time_ms": 50,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 151,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 171,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 122,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      111
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      5,
+      9,
+      12,
+      12,
+      16,
+      15
+    ]
+  },
+  {
+    "time_ms": 51,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 151,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 173,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 130,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      1,
+      0,
+      0,
+      6,
+      10,
+      12,
+      13,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 52,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 151,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 173,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 180,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      10
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      1,
+      6,
+      11,
+      12,
+      13,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 53,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 165,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 180,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 130,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      1,
+      5,
+      11,
+      13,
+      13,
+      18,
+      16
+    ]
+  },
+  {
+    "time_ms": 54,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 165,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 186,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 183,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      15,
+      124
+    ],
+    "queue_lengths": [
+      2,
+      1,
+      0,
+      1,
+      6,
+      11,
+      13,
+      13,
+      16,
+      16
+    ]
+  },
+  {
+    "time_ms": 55,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 165,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 186,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 187,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      19
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      1,
+      7,
+      11,
+      13,
+      12,
+      16,
+      16
+    ]
+  },
+  {
+    "time_ms": 56,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 179,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 192,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 187,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      1,
+      7,
+      11,
+      14,
+      12,
+      16,
+      16
+    ]
+  },
+  {
+    "time_ms": 57,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 179,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 192,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 193,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      133
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      7,
+      11,
+      13,
+      12,
+      16,
+      16
+    ]
+  },
+  {
+    "time_ms": 58,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 179,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 195,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 196,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      29,
+      30
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      1,
+      8,
+      11,
+      13,
+      12,
+      15,
+      15
+    ]
+  },
+  {
+    "time_ms": 59,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 189,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 199,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 196,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      139,
+      33
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      7,
+      10,
+      13,
+      12,
+      16,
+      15
+    ]
+  },
+  {
+    "time_ms": 60,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 189,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 199,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 201,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      36
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      7,
+      10,
+      14,
+      11,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 61,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 189,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 137,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 41,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      149
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      7,
+      10,
+      14,
+      11,
+      16,
+      16
+    ]
+  },
+  {
+    "time_ms": 62,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 191,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 207,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 208,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      153,
+      154,
+      156
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      7,
+      11,
+      13,
+      11,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 63,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 191,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 208,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 163,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      49
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      7,
+      11,
+      13,
+      12,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 64,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 191,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 163,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 41,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      161
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      10,
+      13,
+      13,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 65,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 198,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 216,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 167,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      5,
+      10,
+      14,
+      13,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 66,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 198,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 216,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 174,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      59
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      1,
+      0,
+      5,
+      10,
+      14,
+      13,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 67,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 198,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 219,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 174,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      10,
+      15,
+      14,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 68,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 206,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 224,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 225,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      70
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      4,
+      11,
+      16,
+      14,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 69,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 206,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 224,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 229,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      73,
+      172
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      4,
+      11,
+      16,
+      13,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 70,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 206,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 228,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 188,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      76,
+      175,
+      78
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      10,
+      17,
+      12,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 71,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 215,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 235,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 190,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      82,
+      182
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      2,
+      11,
+      18,
+      12,
+      17,
+      15
+    ]
+  },
+  {
+    "time_ms": 72,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 215,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 240,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 235,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      1,
+      1,
+      0,
+      2,
+      11,
+      18,
+      12,
+      18,
+      15
+    ]
+  },
+  {
+    "time_ms": 73,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 215,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 240,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 241,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      91
+    ],
+    "queue_lengths": [
+      4,
+      1,
+      1,
+      0,
+      3,
+      12,
+      18,
+      12,
+      18,
+      15
+    ]
+  },
+  {
+    "time_ms": 74,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 218,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 244,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 245,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      95
+    ],
+    "queue_lengths": [
+      5,
+      1,
+      1,
+      0,
+      4,
+      12,
+      18,
+      11,
+      18,
+      15
+    ]
+  },
+  {
+    "time_ms": 75,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 218,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 250,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 245,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      98,
+      99
+    ],
+    "queue_lengths": [
+      5,
+      1,
+      0,
+      0,
+      5,
+      13,
+      17,
+      12,
+      18,
+      14
+    ]
+  },
+  {
+    "time_ms": 76,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 218,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 250,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 197,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      1,
+      0,
+      0,
+      4,
+      13,
+      17,
+      12,
+      18,
+      14
+    ]
+  },
+  {
+    "time_ms": 77,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 231,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 255,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 258,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      5,
+      1,
+      0,
+      0,
+      4,
+      13,
+      17,
+      13,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 78,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 231,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 257,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 261,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      106
+    ],
+    "queue_lengths": [
+      5,
+      1,
+      0,
+      0,
+      5,
+      13,
+      18,
+      14,
+      18,
+      15
+    ]
+  },
+  {
+    "time_ms": 79,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 231,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 257,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 204,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      203
+    ],
+    "queue_lengths": [
+      4,
+      1,
+      0,
+      0,
+      5,
+      14,
+      19,
+      15,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 80,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 239,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 266,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 2,
+        "group": 2,
+        "packet": 272,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      110,
+      112,
+      205
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      1,
+      1,
+      5,
+      14,
+      18,
+      16,
+      16,
+      16
+    ]
+  },
+  {
+    "time_ms": 81,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 239,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 272,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 273,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      1,
+      5,
+      14,
+      19,
+      17,
+      16,
+      17
+    ]
+  },
+  {
+    "time_ms": 82,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 239,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 280,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 276,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      213,
+      116
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      1,
+      5,
+      14,
+      20,
+      16,
+      17,
+      16
+    ]
+  },
+  {
+    "time_ms": 83,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 243,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 283,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 276,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      214
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      6,
+      15,
+      21,
+      15,
+      18,
+      16
+    ]
+  },
+  {
+    "time_ms": 84,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 243,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 288,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 289,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      123
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      6,
+      15,
+      22,
+      14,
+      18,
+      16
+    ]
+  },
+  {
+    "time_ms": 85,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 243,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 246,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 41,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      }
+    ],
+    "expired": [
+      127,
+      128,
+      220
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      15,
+      21,
+      15,
+      19,
+      15
+    ]
+  },
+  {
+    "time_ms": 86,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 249,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 1,
+        "packet": 297,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 251,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      5,
+      15,
+      21,
+      15,
+      20,
+      16
+    ]
+  },
+  {
+    "time_ms": 87,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 249,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 252,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 68,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      5,
+      15,
+      22,
+      16,
+      20,
+      16
+    ]
+  },
+  {
+    "time_ms": 88,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 249,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 252,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 68,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      230
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      4,
+      15,
+      22,
+      17,
+      20,
+      16
+    ]
+  },
+  {
+    "time_ms": 89,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 256,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 305,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 306,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      140,
+      141,
+      234
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      1,
+      0,
+      4,
+      15,
+      22,
+      17,
+      19,
+      15
+    ]
+  },
+  {
+    "time_ms": 90,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 256,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 305,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 262,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      237,
+      238
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      15,
+      21,
+      17,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 91,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 256,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 308,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 262,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      148,
+      242,
+      150
+    ],
+    "queue_lengths": [
+      2,
+      0,
+      0,
+      0,
+      4,
+      16,
+      21,
+      16,
+      18,
+      14
+    ]
+  },
+  {
+    "time_ms": 92,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 296,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 313,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 314,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      16,
+      22,
+      17,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 93,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 296,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 318,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 267,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      158
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      17,
+      22,
+      16,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 94,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 296,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 267,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 68,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      }
+    ],
+    "expired": [
+      254
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      4,
+      17,
+      22,
+      15,
+      19,
+      15
+    ]
+  },
+  {
+    "time_ms": 95,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 304,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 4,
+        "group": 1,
+        "packet": 284,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 5,
+        "group": 2,
+        "packet": 109,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      164
+    ],
+    "queue_lengths": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      17,
+      23,
+      16,
+      18,
+      15
+    ]
+  },
+  {
+    "time_ms": 96,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 304,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 2,
+        "group": 1,
+        "packet": 327,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 4,
+        "group": 2,
+        "packet": 291,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      4,
+      18,
+      23,
+      16,
+      18,
+      15
+    ]
+  },
+  {
+    "time_ms": 97,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 304,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 331,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 332,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      168
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      1,
+      4,
+      18,
+      23,
+      16,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 98,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 312,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 334,
+        "attempts": 1,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 332,
+        "attempts": 2,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [
+      169,
+      269,
+      270,
+      170
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      0,
+      4,
+      17,
+      22,
+      15,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 99,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 312,
+        "attempts": 2,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 336,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 337,
+        "attempts": 1,
+        "outcome": "delivered"
+      }
+    ],
+    "expired": [],
+    "queue_lengths": [
+      4,
+      1,
+      0,
+      0,
+      4,
+      17,
+      22,
+      16,
+      19,
+      14
+    ]
+  },
+  {
+    "time_ms": 100,
+    "events": [
+      {
+        "vehicle": 0,
+        "group": 0,
+        "packet": 312,
+        "attempts": 3,
+        "outcome": "retry_drop"
+      },
+      {
+        "vehicle": 1,
+        "group": 1,
+        "packet": 336,
+        "attempts": 2,
+        "outcome": "delivered"
+      },
+      {
+        "vehicle": 3,
+        "group": 2,
+        "packet": 340,
+        "attempts": 1,
+        "outcome": "retry_pending"
+      }
+    ],
+    "expired": [
+      176,
+      178,
+      279
+    ],
+    "queue_lengths": [
+      4,
+      0,
+      0,
+      1,
+      4,
+      17,
+      23,
+      15,
+      19,
+      13
+    ]
+  }
+]
