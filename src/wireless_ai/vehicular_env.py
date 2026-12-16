@@ -9,6 +9,7 @@ class Packet:
     created_ms: int
     deadline_ms: int
     attempts: int = 0
+    received_bytes: int = 0
 
 
 class VehicularEnv:
@@ -38,6 +39,7 @@ class VehicularEnv:
         self._last_arrival_ms = None
 
     def add_packet(self, vehicle, size_bytes, deadline_ms):
+
         if not 0 <= vehicle < self.n:
             raise ValueError("Invalid vehicle")
 
@@ -53,9 +55,11 @@ class VehicularEnv:
 
         self.queues[vehicle].append(p)
         self.generated += 1
+
         return p
 
     def generate_arrivals(self):
+
         if self._last_arrival_ms == self.time_ms:
             raise RuntimeError(
                 "Arrivals already generated for this slot"
@@ -64,7 +68,9 @@ class VehicularEnv:
         self._last_arrival_ms = self.time_ms
 
         for v in range(self.n):
+
             if self.rng.random() < self.arrival_prob:
+
                 self.add_packet(
                     v,
                     self.rng.choice([50, 100, 200]),
@@ -72,47 +78,90 @@ class VehicularEnv:
                 )
 
     def eligible(self):
+
         return [
             v for v, q in enumerate(self.queues) if q
         ]
 
     def step(self, selected, receive):
+
         selected = list(selected)
 
         # Check resource constraints
         if (len(selected) > self.n_groups
                 or len(set(selected)) != len(selected)
                 or not set(selected).issubset(self.eligible())):
+
             raise ValueError("Invalid resource allocation")
 
         events = []
 
         # Transmit the first packet in each selected queue
         for group, v in enumerate(selected):
+
             p = self.queues[v][0]
             p.attempts += 1
 
-            success = receive(v, group, p)
+            # Receive a complete packet or a PHY block
+            result = receive(v, group, p)
 
-            if success:
+            attempt = p.attempts
+
+            remaining = (
+                p.size_bytes - p.received_bytes
+            )
+
+            # Maintain compatibility with Step 6A
+            if isinstance(result, bool):
+                received = remaining if result else 0
+            else:
+                received = result
+
+            if not isinstance(received, int):
+                raise ValueError(
+                    "Received bytes must be an integer"
+                )
+
+            if not 0 <= received <= remaining:
+                raise ValueError("Invalid received bytes")
+
+            p.received_bytes += received
+
+            # Entire packet successfully received
+            if p.received_bytes == p.size_bytes:
+
                 self.queues[v].pop(0)
                 self.delivered += 1
                 self.delivered_bytes += p.size_bytes
+
                 outcome = "delivered"
 
+            # Successful PHY block, but packet incomplete
+            elif received > 0:
+
+                p.attempts = 0
+
+                outcome = "partial_delivery"
+
+            # Failed block and retry limit reached
             elif p.attempts >= self.max_attempts:
+
                 self.queues[v].pop(0)
                 self.retry_dropped += 1
+
                 outcome = "retry_drop"
 
+            # Failed block, another attempt is permitted
             else:
+
                 outcome = "retry_pending"
 
             events.append(dict(
                 vehicle=v,
                 group=group,
                 packet=p.id,
-                attempts=p.attempts,
+                attempts=attempt,
+                received_bytes=p.received_bytes,
                 outcome=outcome
             ))
 
@@ -121,13 +170,16 @@ class VehicularEnv:
 
         self.positions = [
             x + speed * self.slot_ms / 1000
-            for x, speed in zip(self.positions, self.speeds)
+            for x, speed in zip(
+                self.positions, self.speeds
+            )
         ]
 
         # Remove expired packets from all queues
         expired_ids = []
 
         for v, queue in enumerate(self.queues):
+
             expired_ids.extend(
                 p.id for p in queue
                 if p.deadline_ms <= self.time_ms
@@ -144,10 +196,13 @@ class VehicularEnv:
             time_ms=self.time_ms,
             events=events,
             expired=expired_ids,
-            queue_lengths=[len(q) for q in self.queues]
+            queue_lengths=[
+                len(q) for q in self.queues
+            ]
         )
 
     def summary(self):
+
         pending = sum(map(len, self.queues))
 
         return dict(
