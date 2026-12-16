@@ -1,0 +1,82 @@
+{
+    "1_perfect": {
+        "seen_speed": {
+            "brier_score": 0.015474666450784581,
+            "ece": 0.03363784169370873,
+            "observed_bler": 0.3297526041666667,
+            "predicted_bler": 0.3354458625786112,
+            "num_blocks": 3072,
+            "point_mae": 0.01693739872104239,
+            "outside_rate": 0.0
+        },
+        "unseen_speed": {
+            "brier_score": 0.016031022856320257,
+            "ece": 0.03293412622271635,
+            "observed_bler": 0.3251953125,
+            "predicted_bler": 0.32774625650486605,
+            "num_blocks": 3072,
+            "point_mae": 0.016109006261797013,
+            "outside_rate": 0.0
+        }
+    },
+    "1_estimated": {
+        "seen_speed": {
+            "brier_score": 0.02081616104936655,
+            "ece": 0.04811358485598157,
+            "observed_bler": 0.4410807291666667,
+            "predicted_bler": 0.4410358320034116,
+            "num_blocks": 3072,
+            "point_mae": 0.017959275890218698,
+            "outside_rate": 0.0146484375
+        },
+        "unseen_speed": {
+            "brier_score": 0.021403088283435328,
+            "ece": 0.04689957903699177,
+            "observed_bler": 0.4322916666666667,
+            "predicted_bler": 0.43179495330248124,
+            "num_blocks": 3072,
+            "point_mae": 0.015038795978245513,
+            "outside_rate": 0.016276041666666668
+        }
+    },
+    "2_perfect": {
+        "seen_speed": {
+            "brier_score": 0.01702110725051831,
+            "ece": 0.04052811202059219,
+            "observed_bler": 0.3603515625,
+            "predicted_bler": 0.36197633613663155,
+            "num_blocks": 6144,
+            "point_mae": 0.0161763368278716,
+            "outside_rate": 0.0
+        },
+        "unseen_speed": {
+            "brier_score": 0.016514717907915376,
+            "ece": 0.037298812951434966,
+            "observed_bler": 0.3577473958333333,
+            "predicted_bler": 0.35815894494794803,
+            "num_blocks": 6144,
+            "point_mae": 0.01744113472551073,
+            "outside_rate": 0.0
+        }
+    },
+    "2_estimated": {
+        "seen_speed": {
+            "brier_score": 0.022715737555138758,
+            "ece": 0.04151358483114499,
+            "observed_bler": 0.4541015625,
+            "predicted_bler": 0.4486962744193909,
+            "num_blocks": 6144,
+            "point_mae": 0.01731635640163481,
+            "outside_rate": 0.00048828125
+        },
+        "unseen_speed": {
+            "brier_score": 0.021047328437627577,
+            "ece": 0.043037501189503724,
+            "observed_bler": 0.4412434895833333,
+            "predicted_bler": 0.4450335622867329,
+            "num_blocks": 6144,
+            "point_mae": 0.01703259081807534,
+            "outside_rate": 0.00048828125
+        }
+    }
+}
